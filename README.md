@@ -12,6 +12,7 @@ binary). Versions are exact:
 - pysigma-backend-splunk 2.1.0 (LGPL-2.1-or-later)
 - pysigma-backend-elasticsearch 2.1.1 (LGPL-3.0-only)
 - pysigma-backend-kusto 1.0.1 (LGPL-3.0-only)
+- python:3.12-slim-bookworm base (PSF-2.0)
 
 Usage:
 

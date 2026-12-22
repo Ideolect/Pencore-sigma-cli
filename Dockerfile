@@ -1,9 +1,8 @@
 # Securenetes' sigma-cli adapter: Sigma rules converted for Splunk, Elastic and Microsoft Sentinel.
-# Built from this pinned recipe; the scanner catalog pins the commit of this file (internal/scanners/catalog/47-t55.yaml).
 FROM python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2
 
 # sigma-cli (LGPL-2.1-or-later), pySigma and the three backends, every version exact.
-# Licences are read in internal/detect/rules/SOURCES.md (in the Securenetes repository); each tool runs unmodified in this container.
+# Each tool runs unmodified in this container. See LICENSES.md.
 RUN pip install --no-cache-dir \
         sigma-cli==3.1.0 \
         pysigma==1.5.1 \
