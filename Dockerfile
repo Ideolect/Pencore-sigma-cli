@@ -3,7 +3,7 @@
 FROM python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2
 
 # sigma-cli (LGPL-2.1-or-later), pySigma and the three backends, every version exact.
-# Licences are read in internal/detect/rules/SOURCES.md; each tool runs unmodified in this container.
+# Licences are read in internal/detect/rules/SOURCES.md (in the Securenetes repository); each tool runs unmodified in this container.
 RUN pip install --no-cache-dir \
         sigma-cli==3.1.0 \
         pysigma==1.5.1 \
