@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Securenetes' sigma-cli adapter.
+"""Pencore's sigma-cli adapter.
 
 Reads a folder of Sigma rules and converts each one with the real sigma-cli for the requested backends
 (Splunk SPL, Elasticsearch Lucene, Microsoft Sentinel KQL). One JSON object per (rule, backend) is written
@@ -77,7 +77,7 @@ def techniques(doc, meta):
 
 
 def sidecar(path):
-    """Securenetes' metadata for the rule (techniques, data source, provenance). Never sent to a SIEM."""
+    """Pencore's metadata for the rule (techniques, data source, provenance). Never sent to a SIEM."""
     base = os.path.splitext(path)[0] + ".meta.json"
     if not os.path.exists(base):
         return {}
@@ -123,7 +123,7 @@ def main():
             continue
         if len(records) >= MAX_RULES * max(1, len(wanted)):
             raise SystemExit("too many rules (max %d)" % MAX_RULES)
-        rid = str(doc.get("id") or uuid.uuid5(uuid.NAMESPACE_URL, "securenetes:" + os.path.relpath(path, root)))
+        rid = str(doc.get("id") or uuid.uuid5(uuid.NAMESPACE_URL, "pencore:" + os.path.relpath(path, root)))
         meta = sidecar(path)
         level = str(doc.get("level") or "informational")
         title = str(doc.get("title") or os.path.basename(path))

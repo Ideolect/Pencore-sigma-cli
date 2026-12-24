@@ -1,4 +1,4 @@
-This adapter repository is Apache-2.0 for Securenetes' own driver (`sigma_convert.py`) and Dockerfile.
+This adapter repository is Apache-2.0 for Pencore's own driver (`sigma_convert.py`) and Dockerfile.
 It installs and runs the following unmodified tools, each under its own licence:
 
 - sigma-cli 3.1.0 — LGPL-2.1-or-later — https://github.com/SigmaHQ/sigma-cli
